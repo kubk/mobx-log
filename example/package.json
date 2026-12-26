@@ -1,7 +1,7 @@
 {
   "name": "my-vite-app",
   "version": "0.0.0",
-  "packageManager": "pnpm@9.15.0",
+  "packageManager": "pnpm@10.34.10",
   "scripts": {
     "start": "vite --force",
     "build": "tsc && vite build",
